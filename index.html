@@ -83,7 +83,6 @@
             text-transform: uppercase;
             letter-spacing: 1px;
             color: #ffffff;
-            background: linear-gradient(180deg, #ff5733 0%, #e64a19 100%) !important;
             text-shadow: 0 2px 4px rgba(0,0,0,0.3);
         }
         .class-item {
@@ -116,18 +115,30 @@
             color: #94a3b8;
         }
         
-        /* Side border accent colors */
+        /* Distinct trainer name backgrounds & side border accent colors */
         .row-najwa { border-left: 6px solid #2dd4bf; }
+        .row-najwa .instructor-name { background: linear-gradient(180deg, #14b8a6 0%, #0d9488 100%); }
         .row-najwa td:not(.instructor-name):not(.empty-cell) { border-left: 4px solid #2dd4bf; text-align: left; padding-left: 15px; background-color: #17243c; }
         
-        .row-fajr { border-left: 6px solid #a78bfa; }
-        .row-fajr td:not(.instructor-name):not(.empty-cell) { border-left: 4px solid #a78bfa; text-align: left; padding-left: 15px; background-color: #17243c; }
+        .row-kawther { border-left: 6px solid #fbbf24; }
+        .row-kawther .instructor-name { background: linear-gradient(180deg, #f59e0b 0%, #d97706 100%); }
+        .row-kawther td:not(.instructor-name):not(.empty-cell) { border-left: 4px solid #fbbf24; text-align: left; padding-left: 15px; background-color: #17243c; }
         
         .row-afnan { border-left: 6px solid #ff6b4a; }
+        .row-afnan .instructor-name { background: linear-gradient(180deg, #ef4444 0%, #dc2626 100%); }
         .row-afnan td:not(.instructor-name):not(.empty-cell) { border-left: 4px solid #ff6b4a; text-align: left; padding-left: 15px; background-color: #17243c; }
         
         .row-thobeka { border-left: 6px solid #3b82f6; }
+        .row-thobeka .instructor-name { background: linear-gradient(180deg, #3b82f6 0%, #2563eb 100%); }
         .row-thobeka td:not(.instructor-name):not(.empty-cell) { border-left: 4px solid #3b82f6; text-align: left; padding-left: 15px; background-color: #17243c; }
+
+        .row-fajr { border-left: 6px solid #a78bfa; }
+        .row-fajr .instructor-name { background: linear-gradient(180deg, #8b5cf6 0%, #7c3aed 100%); }
+        .row-fajr td:not(.instructor-name):not(.empty-cell) { border-left: 4px solid #a78bfa; text-align: left; padding-left: 15px; background-color: #17243c; }
+
+        .row-layla { border-left: 6px solid #06b6d4; }
+        .row-layla .instructor-name { background: linear-gradient(180deg, #06b6d4 0%, #0891b2 100%); }
+        .row-layla td:not(.instructor-name):not(.empty-cell) { border-left: 4px solid #06b6d4; text-align: left; padding-left: 15px; background-color: #17243c; }
 
         .empty-cell { 
             background-color: rgba(22, 34, 53, 0.2) !important; 
@@ -163,6 +174,11 @@
                         <span class="class-time">08:30 - 09:15</span>
                         <span class="class-location">Oasis Fitness Studio</span>
                     </div>
+                    <div class="class-item">
+                        <span class="class-title">Functional Fit (Full Body)</span>
+                        <span class="class-time">11:45 - 12:15</span>
+                        <span class="class-location">Oasis Exercise Room</span>
+                    </div>
                 </td>
                 <td>
                     <div class="class-item">
@@ -171,146 +187,124 @@
                         <span class="class-location">Oasis Fitness Studio</span>
                     </div>
                 </td>
+                <td class="empty-cell"></td>
                 <td>
                     <div class="class-item">
-                        <span class="class-title">Core</span>
-                        <span class="class-time">17:30 - 18:15</span>
-                        <span class="class-location">Oasis Exercise Room</span>
-                    </div>
-                </td>
-                <td>
-                    <div class="class-item">
-                        <span class="class-title">Functional Fit (Upper-Body)</span>
+                        <span class="class-title">Functional Fit (Upper Body)</span>
                         <span class="class-time">11:45 - 12:15</span>
                         <span class="class-location">Oasis Exercise Room</span>
                     </div>
                     <div class="class-item">
                         <span class="class-title">Cross-HIIT</span>
                         <span class="class-time">16:30 - 17:15</span>
-                        <span class="class-location">Oasis Cross-HIIT Studio</span>
-                    </div>
-                </td>
-                <td>
-                    <div class="class-item">
-                        <span class="class-title">Functional Fit (Full-Body)</span>
-                        <span class="class-time">11:45 - 12:15</span>
-                        <span class="class-location">Oasis Exercise Room</span>
-                    </div>
-                    <div class="class-item">
-                        <span class="class-title">Circuit</span>
-                        <span class="class-time">15:15 - 16:00</span>
-                        <span class="class-location">Oasis Exercise Room</span>
-                    </div>
-                </td>
-            </tr>
-
-            <!-- FAJR -->
-            <tr class="row-fajr">
-                <td class="instructor-name">Fajr</td>
-                <td>
-                    <div class="class-item">
-                        <span class="class-title">Functional Fit (Full-Body)</span>
-                        <span class="class-time">11:45 - 12:15</span>
-                        <span class="class-location">Oasis Exercise Room</span>
-                    </div>
-                </td>
-                <td>
-                    <div class="class-item">
-                        <span class="class-title">Spinning</span>
-                        <span class="class-time">08:30 - 09:15</span>
-                        <span class="class-location">Ain Nakhl Complex</span>
-                    </div>
-                    <div class="class-item">
-                        <span class="class-title">Functional Fit (Lower-Body)</span>
-                        <span class="class-time">11:45 - 12:15</span>
-                        <span class="class-location">Oasis Exercise Room</span>
-                    </div>
-                </td>
-                <td>
-                    <div class="class-item">
-                        <span class="class-title">Tabata & Core</span>
-                        <span class="class-time">08:30 - 09:15</span>
-                        <span class="class-location">Ain Nakhl Complex</span>
-                    </div>
-                    <div class="class-item">
-                        <span class="class-title">Functional Fit (Cardio)</span>
-                        <span class="class-time">11:45 - 12:15</span>
-                        <span class="class-location">Oasis Exercise Room</span>
+                        <span class="class-location">Oasis Fitness Studio</span>
                     </div>
                 </td>
                 <td class="empty-cell"></td>
+            </tr>
+
+            <!-- KAWTHER -->
+            <tr class="row-kawther">
+                <td class="instructor-name">Kawther</td>
+                <td>
+                    <div class="class-item">
+                        <span class="class-title">Reformer Pilates (Intermediate)</span>
+                        <span class="class-time">10:00 - 10:45</span>
+                        <span class="class-location">Ain Nakhl Complex</span>
+                    </div>
+                    <div class="class-item">
+                        <span class="class-title">Reformer Pilates (Beginners)</span>
+                        <span class="class-time">17:00 - 17:45</span>
+                        <span class="class-location">Ain Nakhl Complex</span>
+                    </div>
+                </td>
+                <td>
+                    <div class="class-item">
+                        <span class="class-title">Reformer Pilates (Inter./Adva.)</span>
+                        <span class="class-time">11:45 - 12:15</span>
+                        <span class="class-location">Ain Nakhl Complex</span>
+                    </div>
+                    <div class="class-item">
+                        <span class="class-title">Reformer Pilates (Beginners)</span>
+                        <span class="class-time">16:30 - 17:15</span>
+                        <span class="class-location">Ain Nakhl Complex</span>
+                    </div>
+                </td>
+                <td>
+                    <div class="class-item">
+                        <span class="class-title">Reformer Pilates (Beginners)</span>
+                        <span class="class-time">17:00 - 17:45</span>
+                        <span class="class-location">Ain Nakhl Complex</span>
+                    </div>
+                </td>
+                <td>
+                    <div class="class-item">
+                        <span class="class-title">Reformer Pilates (Intermediate)</span>
+                        <span class="class-time">09:30 - 10:15</span>
+                        <span class="class-location">Ain Nakhl Complex</span>
+                    </div>
+                </td>
                 <td class="empty-cell"></td>
             </tr>
 
             <!-- AFNAN -->
             <tr class="row-afnan">
                 <td class="instructor-name">Afnan</td>
+                <td class="empty-cell"></td>
                 <td>
                     <div class="class-item">
-                        <span class="class-title">Reformer Pilates (Intermediate)</span>
-                        <span class="class-time">10:15 - 11:00</span>
-                        <span class="class-location">Ain Nakhl Complex</span>
-                    </div>
-                    <div class="class-item">
-                        <span class="class-title">Reformer Pilates (Beginners)</span>
-                        <span class="class-time">17:00 - 17:45</span>
-                        <span class="class-location">Ain Nakhl Complex</span>
-                    </div>
-                </td>
-                <td>
-                    <div class="class-item">
-                        <span class="class-title">Reformer Pilates (All Levels)</span>
+                        <span class="class-title">Functional Fit (Lower Body)</span>
                         <span class="class-time">11:45 - 12:15</span>
-                        <span class="class-location">Ain Nakhl Complex</span>
-                    </div>
-                    <div class="class-item">
-                        <span class="class-title">Reformer Pilates (Intermediate)</span>
-                        <span class="class-time">16:30 - 17:15</span>
-                        <span class="class-location">Ain Nakhl Complex</span>
+                        <span class="class-location">Oasis Exercise Room</span>
                     </div>
                 </td>
                 <td>
                     <div class="class-item">
-                        <span class="class-title">Reformer Pilates (Beginners)</span>
-                        <span class="class-time">17:00 - 17:45</span>
-                        <span class="class-location">Ain Nakhl</span>
-                    </div>
-                </td>
-                <td>
-                    <div class="class-item">
-                        <span class="class-title">Step & Tone</span>
+                        <span class="class-title">Body-Pump</span>
                         <span class="class-time">08:30 - 09:15</span>
                         <span class="class-location">Ain Nakhl Complex</span>
                     </div>
                     <div class="class-item">
-                        <span class="class-title">Reformer Pilates (All Levels)</span>
+                        <span class="class-title">Reformer Pilates (Inter./Adva.)</span>
+                        <span class="class-time">10:00 - 10:45</span>
+                        <span class="class-location">Ain Nakhl Complex</span>
+                    </div>
+                </td>
+                <td>
+                    <div class="class-item">
+                        <span class="class-title">Strong by Zumba</span>
+                        <span class="class-time">08:30 - 09:15</span>
+                        <span class="class-location">Ain Nakhl Complex</span>
+                    </div>
+                    <div class="class-item">
+                        <span class="class-title">Reformer Pilates (Inter./Adva.)</span>
                         <span class="class-time">11:45 - 12:15</span>
                         <span class="class-location">Ain Nakhl Complex</span>
                     </div>
                 </td>
-                <td class="empty-cell"></td>
+                <td>
+                    <div class="class-item">
+                        <span class="class-title">Reformer Pilates (Beginners)</span>
+                        <span class="class-time">09:30 - 10:15</span>
+                        <span class="class-location">Ain Nakhl Complex</span>
+                    </div>
+                    <div class="class-item">
+                        <span class="class-title">Functional Fit (Full Body)</span>
+                        <span class="class-time">11:45 - 12:15</span>
+                        <span class="class-location">Oasis Exercise Room</span>
+                    </div>
+                </td>
             </tr>
 
             <!-- THOBEKA -->
             <tr class="row-thobeka">
                 <td class="instructor-name">Thobeka</td>
+                <td class="empty-cell"></td>
                 <td>
                     <div class="class-item">
-                        <span class="class-title">Stretching</span>
-                        <span class="class-time">16:30 - 17:00</span>
-                        <span class="class-location">Oasis Exercise Room</span>
-                    </div>
-                    <div class="class-item">
-                        <span class="class-title">Total Body</span>
-                        <span class="class-time">18:00 - 18:45</span>
-                        <span class="class-location">Oasis Exercise Room</span>
-                    </div>
-                </td>
-                <td>
-                    <div class="class-item">
-                        <span class="class-title">Box Fit</span>
-                        <span class="class-time">17:30 - 18:15</span>
-                        <span class="class-location">Oasis Fitness Studio</span>
+                        <span class="class-title">Spinning</span>
+                        <span class="class-time">08:30 - 09:15</span>
+                        <span class="class-location">Ain Nakhl Complex</span>
                     </div>
                 </td>
                 <td class="empty-cell"></td>
@@ -322,6 +316,72 @@
                         <span class="class-location">Oasis Fitness Studio</span>
                     </div>
                 </td>
+            </tr>
+
+            <!-- FAJR -->
+            <tr class="row-fajr">
+                <td class="instructor-name">Fajr</td>
+                <td>
+                    <div class="class-item">
+                        <span class="class-title">Core</span>
+                        <span class="class-time">16:30 - 17:00</span>
+                        <span class="class-location">Oasis Exercise Room</span>
+                    </div>
+                    <div class="class-item">
+                        <span class="class-title">Total Body</span>
+                        <span class="class-time">18:15 - 19:00</span>
+                        <span class="class-location">Oasis Exercise Room</span>
+                    </div>
+                </td>
+                <td>
+                    <div class="class-item">
+                        <span class="class-title">Spinning</span>
+                        <span class="class-time">18:00 - 18:45</span>
+                        <span class="class-location">Ain Nakhl Complex</span>
+                    </div>
+                </td>
+                <td>
+                    <div class="class-item">
+                        <span class="class-title">Functional Fit (Cardio)</span>
+                        <span class="class-time">11:45 - 12:15</span>
+                        <span class="class-location">Oasis Exercise Room</span>
+                    </div>
+                    <div class="class-item">
+                        <span class="class-title">Circuit</span>
+                        <span class="class-time">18:00 - 18:45</span>
+                        <span class="class-location">Ain Nakhl Complex</span>
+                    </div>
+                </td>
+                <td>
+                    <div class="class-item">
+                        <span class="class-title">Tabata - Core</span>
+                        <span class="class-time">18:00 - 18:45</span>
+                        <span class="class-location">Oasis Exercise Room</span>
+                    </div>
+                </td>
+                <td>
+                    <div class="class-item">
+                        <span class="class-title">HIIT</span>
+                        <span class="class-time">16:00 - 16:30</span>
+                        <span class="class-location">Oasis Exercise Room</span>
+                    </div>
+                </td>
+            </tr>
+
+            <!-- LAYLA -->
+            <tr class="row-layla">
+                <td class="instructor-name">Layla</td>
+                <td class="empty-cell"></td>
+                <td class="empty-cell"></td>
+                <td>
+                    <div class="class-item">
+                        <span class="class-title">Cross-HIIT Open</span>
+                        <span class="class-time">17:30 - 18:30</span>
+                        <span class="class-location">Oasis Fitness Studio</span>
+                    </div>
+                </td>
+                <td class="empty-cell"></td>
+                <td class="empty-cell"></td>
             </tr>
         </tbody>
     </table>
